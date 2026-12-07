@@ -97,7 +97,3 @@ redis-cli KEYS 'session:*'
 ## Key takeaway
 Caching improves repeated reads, but cache consistency must be designed. TTL and explicit invalidation are tools for managing stale data; the right approach depends on how much staleness the application can tolerate.
 
-## Screenshots
-Add the original screenshots captured during the lab to this folder.
-
-![Cache behavior and invalidation](screenshots/01-cache-behavior.png)
