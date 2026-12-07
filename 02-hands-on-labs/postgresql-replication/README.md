@@ -111,7 +111,3 @@ The expected restored dataset contained 1000 rows on both sides.
 ## Key takeaway
 Replication supports read scaling and recovery from primary failure, but it does not replace independent backups. A reliable design must account for lag, promotion, split-brain prevention, and restore procedures.
 
-## Screenshots
-Add the original screenshots captured during the lab to this folder.
-
-![Primary and standby replication checks](screenshots/01-replication-status.png)
