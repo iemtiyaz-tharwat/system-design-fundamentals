@@ -1,0 +1,11 @@
+# OS/editor
+.DS_Store
+.AppleDouble
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
