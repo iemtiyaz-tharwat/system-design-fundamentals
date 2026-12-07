@@ -36,7 +36,3 @@ ON photos USING btree (user_id);
 ## Key takeaway
 An index is not a universal performance switch. It should be selected to support real query patterns and verified through `EXPLAIN ANALYZE`.
 
-## Screenshots
-Add the original screenshots captured during the lab to this folder and update the image references if needed.
-
-![Query plan before and after indexing](screenshots/01-query-plan.png)
